@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💰 Intelligent Expense Tracker</h1>
+  </header>
+
+  <div class="container">
+    <h2>Add Expense</h2>
+    <form id="expenseForm">
+      <input type="text" id="description" placeholder="Expense description" required>
+      <input type="number" id="amount" placeholder="Amount (₹)" required>
+      <select id="category" required>
+        <option value="" disabled selected>Choose category</option>
+        <option value="Food">🍔 Food</option>
+        <option value="Travel">🚌 Travel</option>
+        <option value="Shopping">🛒 Shopping</option>
+        <option value="Other">📌 Other</option>
+      </select>
+      <button type="submit">➕ Add Expense</button>
+    </form>
+
+    <h2>Expenses</h2>
+    <ul id="expenseList"></ul>
+    <button id="clearAll">🗑️ Clear All</button>
+
+
+    <h2>Summary</h2>
+    <div id="summary">
+      <p><strong>Total:</strong> ₹<span id="total">0</span></p>
+      <ul id="categorySummary"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
